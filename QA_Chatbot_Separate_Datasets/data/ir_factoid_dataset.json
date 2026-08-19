@@ -1,0 +1,18 @@
+{
+  "documents": [
+    {"id":"IR01","title":"Python","text":"Python is a high-level programming language. Python was created by Guido van Rossum. Python was first released in 1991. It emphasizes readability."},
+    {"id":"IR02","title":"India","text":"India is a country in South Asia. The capital of India is New Delhi. India is known for its cultural and linguistic diversity."},
+    {"id":"IR03","title":"Google","text":"Google is a technology company. Google was founded by Larry Page and Sergey Brin. It is known for web search and internet services."},
+    {"id":"IR04","title":"Solar System","text":"Jupiter is the largest planet in the Solar System. It is a gas giant and has many moons."},
+    {"id":"IR05","title":"Telephone","text":"Alexander Graham Bell is commonly credited with inventing the telephone. The telephone became an important communication technology."},
+    {"id":"IR06","title":"Artificial Intelligence","text":"Artificial intelligence enables machines to perform tasks that normally require human intelligence, including learning, reasoning and language understanding."}
+  ],
+  "evaluation": [
+    {"question":"Who developed Python?","answer":"Guido van Rossum"},
+    {"question":"When was Python first released?","answer":"1991"},
+    {"question":"What is the capital of India?","answer":"New Delhi"},
+    {"question":"Who founded Google?","answer":"Larry Page and Sergey Brin"},
+    {"question":"What is the largest planet?","answer":"Jupiter"},
+    {"question":"Who invented the telephone?","answer":"Alexander Graham Bell"}
+  ]
+}

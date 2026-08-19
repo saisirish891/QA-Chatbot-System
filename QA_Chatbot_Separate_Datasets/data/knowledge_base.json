@@ -1,0 +1,21 @@
+{
+  "facts": [
+    {"subject":"Python","relation":"creator","object":"Guido van Rossum","question_patterns":["Who developed Python?","Who created Python?"]},
+    {"subject":"Python","relation":"first release year","object":"1991","question_patterns":["When was Python first released?"]},
+    {"subject":"India","relation":"capital","object":"New Delhi","question_patterns":["What is the capital of India?","What is India's capital?"]},
+    {"subject":"Bengaluru","relation":"state capital","object":"Karnataka","question_patterns":["Bengaluru is the capital of which state?","Which state has Bengaluru as its capital?"]},
+    {"subject":"Google","relation":"founders","object":"Larry Page and Sergey Brin","question_patterns":["Who founded Google?","Who are the founders of Google?"]},
+    {"subject":"Mahatma Gandhi","relation":"birth year","object":"1869","question_patterns":["When was Mahatma Gandhi born?","What year was Gandhi born?"]},
+    {"subject":"India","relation":"currency","object":"Indian rupee","question_patterns":["What is the currency of India?","What currency is used in India?"]},
+    {"subject":"Earth","relation":"natural satellite","object":"Moon","question_patterns":["What is Earth's natural satellite?","Which is the natural satellite of Earth?"]}
+  ],
+  "evaluation": [
+    {"question":"Who developed Python?","answer":"Guido van Rossum"},
+    {"question":"What is the capital of India?","answer":"New Delhi"},
+    {"question":"Bengaluru is the capital of which state?","answer":"Karnataka"},
+    {"question":"Who founded Google?","answer":"Larry Page and Sergey Brin"},
+    {"question":"When was Mahatma Gandhi born?","answer":"1869"},
+    {"question":"What is the currency of India?","answer":"Indian rupee"},
+    {"question":"What is Earth's natural satellite?","answer":"Moon"}
+  ]
+}
